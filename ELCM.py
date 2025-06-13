@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 from io import BytesIO
 
+import utils.transport
+import utils.session
 def main():
     st.title("Employee Seating Location Mapper 🏢")
 
@@ -95,5 +97,5 @@ def main():
         except Exception as e:
             st.error(f"❌ Error: {str(e)}")
 
-if __name__ == "__main__":
+if _name_ == "__main__":
     main()
